@@ -1,108 +1,56 @@
-# 👩‍💻 Anuradha Dwivedi
+I'm a  Computer Science graduate currently pursuing an MCA in Artificial Intelligence and Machine Learning at Amity University.
 
-**MCA AIML Student | Aspiring AI/ML Engineer | Python & Data Science Enthusiast**
+My interests include Python development, data analytics, machine learning, and building practical software solutions.
 
-📍 India  
-🎯 Learning, Building & Growing Towards AI/ML Engineering
+Through my internship experience, I have gained hands-on exposure to Python development, automation, database integration, web development, and AI data operations.
 
----
+💻 TECHNICAL SKILLS
 
-## ✨ About Me
+• Programming – Python, SQL
+• Web Development – HTML, CSS, JavaScript ,Reactjs , Bootstrap
+• Backend – Flask, REST APIs
+• Databases – MySQL, SQL Server, SQLite
+• Tools – Git, GitHub, VS Code, Linux
 
-Hi! I'm Anuradha, an MCA student specializing in **Artificial Intelligence and Machine Learning**.
+📚 CURRENTLY LEARNING
 
-I'm passionate about Artificial Intelligence, Machine Learning, Data Science, and building real-world technology solutions.
+• Python and Data Structures & Algorithms
+• Advanced SQL
+• Data Analysis and Visualization
+• Statistics and Machine Learning Fundamentals
 
-I believe in learning by doing, solving problems, and continuously improving my technical skills.
+🚀 PROJECTS & EXPERIENCE
 
-- 🎓 Pursuing MCA in Artificial Intelligence & Machine Learning.
-- 🌱 Currently learning Python, SQL, and Data Science.
-- 🤖 Exploring AI, Machine Learning, and Data Analytics.
-- 💻 Practicing problem-solving and Data Structures & Algorithms.
-- 🔭 Interested in building practical AI/ML projects.
-- 👯 Open to beginner-friendly collaborations and open-source learning.
-- 🎯 Goal: Become an AI/ML Engineer.
+🌱 CropSense AI – AI-Powered Farming Assistant
 
----
+Contributed to the development of a farming assistant that provides crop recommendations based on soil and environmental conditions, using Python, Flask and machine learning.
 
-## 🛠️ Tech Stack & Tools
+💻 Python Development | CareerMyntra
 
-**Programming Languages**
-- Python
-- Java
-- C
-- C++
+Worked on Python-based automation, PDF-to-Excel data extraction, backend functionality, debugging and database integration.
 
-**Database**
-- MySQL
-- MongoDB
-- SQL
+🤖 AI Operations | Qualitas Global
 
-**AI & Data Science (Learning)**
-- NumPy
-- Pandas
-- Matplotlib
-- Scikit-learn
+Gained experience in image and video annotation, data labeling and quality assurance for AI workflows.
 
-**Development Tools**
-- Git
-- GitHub
-- Linux
-- VS Code
+🌐 Web Development | The Developers Arena
 
-**Web Technologies**
-- HTML
-- CSS
-- JavaScript
-- React
-- Bootstrap
+Gained practical exposure to frontend development and responsive web interfaces.
 
----
+🎯 CAREER OBJECTIVE
 
-## 📚 Currently Learning
+My long-term goal is to become an AI/ML Engineer. I am currently strengthening my programming and analytical skills through consistent coding practice and hands-on projects.
 
-- Python Programming
-- Data Structures & Algorithms
-- SQL and Database Management
-- NumPy & Pandas
-- Statistics and Probability
-- Machine Learning Fundamentals
-- Data Science
+I am open to internships and entry-level opportunities in:
 
----
+• Python Development
+• Data Analytics
+• Machine Learning
+• Artificial Intelligence
+• Software Development
 
-## 🚀 My Goals
+I document my learning journey and coding practice on GitHub.
 
-- Build strong programming fundamentals.
-- Solve coding problems consistently.
-- Develop real-world Machine Learning projects.
-- Contribute to open-source projects.
-- Build a strong technical portfolio.
-- Secure an AI/ML internship or entry-level opportunity.
+🔗 GitHub – https://github.com/anuradhadwivedi2021
 
----
-
-## 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://linkedin.com/in/anuradha-dwivedi-6523512a1)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)](https://instagram.com/i___am__anu)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?logo=youtube&logoColor=white)](https://youtube.com/@Codexani)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:anuradha.dwivedi2021@gmail.com)
-
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=anuradhadwivedi2021&theme=github_dark&hide_border=true)
-
-![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=anuradhadwivedi2021&theme=github_dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=anuradhadwivedi2021&layout=compact&theme=github_dark&hide_border=true)
-
----
-
-### 💡 My Learning Philosophy
-
-*"Consistency beats talent. Small improvements every day lead to big achievements."* 🚀
-
-**Thanks for visiting my profile! Let's learn, build, and grow together.**
+📍 Pune, Maharashtra, India
